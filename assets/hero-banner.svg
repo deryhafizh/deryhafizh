@@ -1,0 +1,288 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="276" viewBox="0 0 860 276" role="img" aria-label="Dery Hafizh Latief Portfolio Banner">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="858" height="274" rx="22"/>
+    </clipPath>
+
+    <linearGradient id="pastel-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C592C9"/>
+      <stop offset="52%" stop-color="#9E98DC"/>
+      <stop offset="100%" stop-color="#7F98E6"/>
+    </linearGradient>
+
+    <linearGradient id="ribbon-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C592C9" stop-opacity="0.14"/>
+      <stop offset="50%" stop-color="#9E98DC" stop-opacity="0.11"/>
+      <stop offset="100%" stop-color="#7F98E6" stop-opacity="0.14"/>
+    </linearGradient>
+
+    <linearGradient id="wave-back" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C592C9" stop-opacity="0.30"/>
+      <stop offset="25%" stop-color="#9E98DC" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#7F98E6" stop-opacity="0.32"/>
+      <stop offset="75%" stop-color="#9E98DC" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#C592C9" stop-opacity="0.30"/>
+    </linearGradient>
+
+    <linearGradient id="wave-mid" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7F98E6" stop-opacity="0.34"/>
+      <stop offset="25%" stop-color="#9E98DC" stop-opacity="0.30"/>
+      <stop offset="50%" stop-color="#C592C9" stop-opacity="0.28"/>
+      <stop offset="75%" stop-color="#9E98DC" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#7F98E6" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <linearGradient id="wave-front" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C592C9" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#7F98E6" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#C592C9" stop-opacity="0.22"/>
+    </linearGradient>
+
+    <!-- Crystal gradients -->
+    <radialGradient id="crys-aura" cx="50%" cy="48%" r="50%">
+      <stop offset="0%" stop-color="#C592C9" stop-opacity="0.38"/>
+      <stop offset="60%" stop-color="#9E98DC" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#7F98E6" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="crys-tl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F7EEFF"/>
+      <stop offset="100%" stop-color="#D6B4F4"/>
+    </linearGradient>
+    <linearGradient id="crys-tc" x1="20%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#E3C4F9"/>
+      <stop offset="55%" stop-color="#B89AE6"/>
+      <stop offset="100%" stop-color="#8E87DC"/>
+    </linearGradient>
+    <linearGradient id="crys-tr" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B8A9EC"/>
+      <stop offset="100%" stop-color="#7F98E6"/>
+    </linearGradient>
+    <linearGradient id="crys-bl" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#B99AE6"/>
+      <stop offset="100%" stop-color="#6F67C2"/>
+    </linearGradient>
+    <linearGradient id="crys-bc" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#8879D4"/>
+      <stop offset="100%" stop-color="#4F4698"/>
+    </linearGradient>
+    <linearGradient id="crys-br" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#6D63BD"/>
+      <stop offset="100%" stop-color="#3E367E"/>
+    </linearGradient>
+
+    <!-- DH Logo gradients -->
+    <linearGradient id="dh-core" x1="18%" y1="10%" x2="82%" y2="92%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="56%" stop-color="#F4EDFC"/>
+      <stop offset="100%" stop-color="#E1DEFA"/>
+    </linearGradient>
+    <linearGradient id="dh-ear-l" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#DFB4E4"/>
+      <stop offset="100%" stop-color="#9E98DC"/>
+    </linearGradient>
+    <linearGradient id="dh-ear-r" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#A99FE4"/>
+      <stop offset="100%" stop-color="#7F98E6"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes waveLeft {
+      from { transform: translateX(0); }
+      to { transform: translateX(-860px); }
+    }
+    @keyframes waveRight {
+      from { transform: translateX(-860px); }
+      to { transform: translateX(0); }
+    }
+    @keyframes crystalFloat {
+      0%, 100% { transform: translateY(-4px) rotate(-1.5deg); }
+      50% { transform: translateY(5px) rotate(1.5deg); }
+    }
+    @keyframes shardFloat {
+      0%, 100% { transform: translateY(-5px); }
+      50% { transform: translateY(5px); }
+    }
+    @keyframes ripplePulse {
+      0%, 100% { transform: scaleX(0.92); opacity: 0.45; }
+      50% { transform: scaleX(1.18); opacity: 0.82; }
+    }
+    @keyframes bubbleRise {
+      0% { transform: translateY(14px); opacity: 0; }
+      25% { opacity: 0.78; }
+      80% { opacity: 0.55; }
+      100% { transform: translateY(-28px); opacity: 0; }
+    }
+    @keyframes catBlink {
+      0%, 92%, 100% { transform: scaleY(1); }
+      96% { transform: scaleY(0.1); }
+    }
+    @keyframes tailWag {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(9deg); }
+    }
+    .w-slow { animation: waveLeft 22s linear infinite; }
+    .w-mid { animation: waveRight 17s linear infinite; }
+    .w-fast { animation: waveLeft 13s linear infinite; }
+    .c-float { transform-box: fill-box; transform-origin: center; animation: crystalFloat 4.6s ease-in-out infinite; }
+    .s-float-a { animation: shardFloat 6.2s ease-in-out infinite; }
+    .s-float-b { animation: shardFloat 7.4s ease-in-out -2.4s infinite; }
+    .ripple { transform-box: fill-box; transform-origin: center; animation: ripplePulse 4.6s ease-in-out infinite; }
+    .b1 { animation: bubbleRise 5.6s ease-in-out -0.6s infinite; }
+    .b2 { animation: bubbleRise 6.8s ease-in-out -2.2s infinite; }
+    .b3 { animation: bubbleRise 6.0s ease-in-out -3.8s infinite; }
+    .b4 { animation: bubbleRise 7.2s ease-in-out -1.4s infinite; }
+    .b5 { animation: bubbleRise 5.4s ease-in-out -4.2s infinite; }
+    .cat-eyes { transform-origin: 48px 47px; animation: catBlink 4.4s ease-in-out infinite; }
+    .cat-tail { transform-origin: 66px 84px; animation: tailWag 2.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .w-slow, .w-mid, .w-fast, .c-float, .s-float-a, .s-float-b, .ripple, .b1, .b2, .b3, .b4, .b5, .cat-eyes, .cat-tail {
+        animation: none !important;
+      }
+    }
+  </style>
+
+  <!-- Base white card -->
+  <rect x="1" y="1" width="858" height="274" rx="22" fill="#FFFFFF"/>
+
+  <g clip-path="url(#card-clip)">
+    <!-- Subtle top pastel hairline -->
+    <rect x="0" y="0" width="860" height="3.5" fill="url(#pastel-grad)"/>
+
+    <!-- Ambient pastel silk wave ribbon behind hero text -->
+    <path d="M0,104 C215,64 645,144 860,104 L860,136 C645,176 215,96 0,136 Z" fill="url(#ribbon-1)"/>
+    <path d="M0,104 C215,64 645,144 860,104" fill="none" stroke="#9E98DC" stroke-opacity="0.24" stroke-width="1"/>
+
+    <!-- Top bar: DH Crystal Cat logo + wordmark (left) and Gunadarma kicker badge (right) -->
+    <g transform="translate(26, 17) scale(0.56)">
+      <path d="M46.5 49.5 C56.5 49.5 61 42.5 57.5 35.5 C55.8 32.2 52.5 33.8 53.6 36.8" fill="none" stroke="#4F4698" stroke-width="3.2" stroke-linecap="round" stroke-opacity="0.82"/>
+      <path d="M46.5 49.5 C56.5 49.5 61 42.5 57.5 35.5 C55.8 32.2 52.5 33.8 53.6 36.8" fill="none" stroke="url(#pastel-grad)" stroke-width="1.7" stroke-linecap="round"/>
+      <polygon points="14,7 25,16 32,13 39,16 50,7 55,24 52,41 32,58 12,41 9,24" fill="url(#dh-core)"/>
+      <polygon points="15.5,11.5 12.2,22 22.8,17.4" fill="url(#dh-ear-l)" opacity="0.92"/>
+      <polygon points="48.5,11.5 51.8,22 41.2,17.4" fill="url(#dh-ear-r)" opacity="0.92"/>
+      <polygon points="12,41 17.4,40.2 32,58" fill="#B89AE6" opacity="0.82"/>
+      <polygon points="52,41 46.6,40.2 32,58" fill="#6F67C2" opacity="0.86"/>
+      <polygon points="14,7 25,16 32,13 39,16 50,7 55,24 52,41 32,58 12,41 9,24" fill="none" stroke="#4F4698" stroke-width="1.8" stroke-linejoin="round"/>
+      <g fill="#1E293B">
+        <path fill-rule="evenodd" d="M17.8 24.4 H24.0 C28.8 24.4 31.4 27.5 31.4 32.1 C31.4 36.7 28.8 39.8 24.0 39.8 H17.8 V38.3 H19.3 V25.9 H17.8 Z M22.2 26.1 V38.1 H23.9 C27.0 38.1 28.5 35.8 28.5 32.1 C28.5 28.4 27.0 26.1 23.9 26.1 Z"/>
+        <path d="M33.2 24.4 H38.8 V25.9 H37.3 V31.2 H42.5 V25.9 H41.0 V24.4 H46.6 V25.9 H45.2 V38.3 H46.6 V39.8 H41.0 V38.3 H42.5 V32.9 H37.3 V38.3 H38.8 V39.8 H33.2 V38.3 H34.6 V25.9 H33.2 Z"/>
+      </g>
+      <polygon points="32,43.8 34.4,46.8 32,49.8 29.6,46.8" fill="#4F4698"/>
+    </g>
+    <text x="70" y="40" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="600" font-style="italic" fill="#1E293B">Dery Hafizh</text>
+
+    <!-- Top-right editorial kicker pill -->
+    <rect x="518" y="21" width="316" height="28" rx="14" fill="#F9F8FD" stroke="#E5E1F2" stroke-width="1.2"/>
+    <rect x="533" y="31.5" width="7" height="7" rx="1.5" transform="rotate(45 536.5 35)" fill="url(#pastel-grad)"/>
+    <text x="548" y="39" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#4F4698">Universitas Gunadarma · S1 Informatika '25</text>
+
+    <!-- Editorial Hero Headline -->
+    <text x="430" y="97" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="33" font-weight="700" letter-spacing="-0.4" fill="#1E293B">Halo, saya Dery Hafizh.</text>
+    <text x="430" y="131" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="22.5" font-weight="600">
+      <tspan font-style="italic" fill="#4F4698">Membangun ide</tspan>
+      <tspan fill="#1E293B"> menjadi produk web yang bersih &amp; fungsional.</tspan>
+    </text>
+    <text x="430" y="157" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2.1" fill="#4F4698">WEB DEVELOPMENT  ·  GO / C / COBOL  ·  DATA EXPLORATION</text>
+
+    <!-- Giant DERY depth watermark behind water horizon -->
+    <text x="430" y="252" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="108" font-weight="700" letter-spacing="26" fill="url(#pastel-grad)" opacity="0.16">DERY</text>
+
+    <!-- Ambient rising pastel micro-bubbles around DERY & waves -->
+    <g>
+      <circle cx="96" cy="212" r="2.6" fill="#C592C9" class="b1"/>
+      <circle cx="152" cy="226" r="3.4" fill="#FFFFFF" stroke="#9E98DC" stroke-width="1.2" class="b2"/>
+      <circle cx="218" cy="204" r="2.2" fill="#7F98E6" class="b3"/>
+      <circle cx="284" cy="220" r="3.2" fill="#FFFFFF" stroke="#C592C9" stroke-width="1.2" class="b4"/>
+      <circle cx="348" cy="210" r="2.4" fill="#9E98DC" class="b5"/>
+      <circle cx="386" cy="196" r="3.0" fill="#FFFFFF" stroke="#7F98E6" stroke-width="1.2" class="b1"/>
+      <circle cx="476" cy="198" r="2.8" fill="#FFFFFF" stroke="#C592C9" stroke-width="1.2" class="b3"/>
+      <circle cx="520" cy="218" r="2.4" fill="#7F98E6" class="b2"/>
+      <circle cx="586" cy="208" r="3.4" fill="#FFFFFF" stroke="#9E98DC" stroke-width="1.2" class="b4"/>
+      <circle cx="648" cy="224" r="2.2" fill="#C592C9" class="b5"/>
+      <circle cx="710" cy="212" r="3.0" fill="#FFFFFF" stroke="#7F98E6" stroke-width="1.2" class="b1"/>
+    </g>
+
+    <!-- Flanking miniature floating background crystal shards -->
+    <g class="s-float-a" opacity="0.44">
+      <g transform="translate(158, 184)">
+        <polygon points="12,0 22,15 12,38 2,15" fill="url(#crys-tl)"/>
+        <polygon points="12,0 22,15 12,38" fill="#9E98DC" opacity="0.55"/>
+        <path d="M12 0 L12 38 M2 15 L22 15" stroke="#FFFFFF" stroke-opacity="0.65" stroke-width="0.9"/>
+      </g>
+    </g>
+    <g class="s-float-b" opacity="0.42">
+      <g transform="translate(674, 188)">
+        <polygon points="11,0 20,14 11,34 2,14" fill="url(#crys-tr)"/>
+        <polygon points="11,0 20,14 11,34" fill="#4F4698" opacity="0.38"/>
+        <path d="M11 0 L11 34 M2 14 L20 14" stroke="#FFFFFF" stroke-opacity="0.6" stroke-width="0.9"/>
+      </g>
+    </g>
+
+    <!-- Back wave layer (behind central purple crystal) -->
+    <g class="w-slow">
+      <path fill="url(#wave-back)" d="M0,214 C215,186 645,242 860,214 C1075,186 1505,242 1720,214 L1720,276 L0,276 Z"/>
+    </g>
+
+    <!-- Central sculptural faceted purple crystal hovering right above the water crest -->
+    <g transform="translate(396, 166) scale(0.70)">
+      <g class="c-float">
+        <ellipse cx="48" cy="68" rx="44" ry="50" fill="url(#crys-aura)"/>
+        <polygon points="48,10 22,52 36,58" fill="url(#crys-tl)"/>
+        <polygon points="48,10 36,58 60,58" fill="url(#crys-tc)"/>
+        <polygon points="48,10 60,58 74,52" fill="url(#crys-tr)"/>
+        <polygon points="22,52 36,58 48,126" fill="url(#crys-bl)"/>
+        <polygon points="36,58 60,58 48,126" fill="url(#crys-bc)"/>
+        <polygon points="60,58 74,52 48,126" fill="url(#crys-br)"/>
+        <polygon points="48,10 74,52 48,126 22,52" fill="none" stroke="#4F4698" stroke-opacity="0.38" stroke-width="1.3" stroke-linejoin="round"/>
+        <path d="M48 10 L36 58 L48 126 M48 10 L60 58 L48 126 M22 52 L36 58 L60 58 L74 52" fill="none" stroke="#FFFFFF" stroke-opacity="0.68" stroke-width="1.2" stroke-linejoin="round"/>
+        <polygon points="47,18 33,47 41,51" fill="#FFFFFF" opacity="0.36"/>
+      </g>
+    </g>
+
+    <!-- Front translucent wave layers & soft bottom surface handoff -->
+    <g class="w-mid">
+      <path fill="url(#wave-mid)" d="M0,230 C215,256 645,204 860,230 C1075,256 1505,204 1720,230 L1720,276 L0,276 Z"/>
+    </g>
+    <g class="w-fast">
+      <path fill="url(#wave-front)" d="M0,244 C215,226 645,260 860,244 C1075,226 1505,260 1720,244 L1720,276 L0,276 Z"/>
+    </g>
+    <path fill="#F9F8FD" d="M0,260 C220,248 440,268 660,256 C760,250 820,258 860,254 L860,276 L0,276 Z"/>
+
+    <!-- Subtle elliptical water ripple beneath the floating crystal -->
+    <ellipse cx="430" cy="240" rx="46" ry="7.5" fill="rgba(255,255,255,0.2)" stroke="#7F78C8" stroke-opacity="0.58" stroke-width="1.3" class="ripple"/>
+
+    <!-- Signature pastel cat companion perched politely in bottom-right corner -->
+    <g transform="translate(768, 192) scale(0.72)">
+      <ellipse cx="48" cy="97" rx="21" ry="4.5" fill="#4F4698" opacity="0.22"/>
+      <g class="cat-tail">
+        <path d="M66 84 C80 82 86 68 78 58 C74 53 68 56 71 62" fill="none" stroke="#1E293B" stroke-width="4.5" stroke-linecap="round"/>
+        <path d="M66 84 C80 82 86 68 78 58 C74 53 68 56 71 62" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round"/>
+      </g>
+      <path d="M28 84 C27 68 33 56 48 56 C63 56 69 68 68 84 C68 91 61 94 48 94 C35 94 28 91 28 84 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+      <ellipse cx="48" cy="79" rx="11" ry="9" fill="#F3F0FA"/>
+      <path d="M34 62 Q48 68 62 62" fill="none" stroke="url(#pastel-grad)" stroke-width="4.5" stroke-linecap="round"/>
+      <circle cx="48" cy="67" r="3.2" fill="url(#pastel-grad)" stroke="#1E293B" stroke-width="1.4"/>
+      <path d="M28 45 L25 22 L42 33 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M29 40 L28 28 L38 35 Z" fill="url(#pastel-grad)" opacity="0.85"/>
+      <path d="M68 45 L71 22 L54 33 Z" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4" stroke-linejoin="round"/>
+      <path d="M67 40 L68 28 L58 35 Z" fill="url(#pastel-grad)" opacity="0.85"/>
+      <ellipse cx="48" cy="47" rx="23" ry="19" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.4"/>
+      <path d="M45 29 L48 35 L51 29" fill="none" stroke="url(#pastel-grad)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+      <ellipse cx="33" cy="52" rx="4" ry="2.4" fill="#C592C9" opacity="0.48"/>
+      <ellipse cx="63" cy="52" rx="4" ry="2.4" fill="#C592C9" opacity="0.48"/>
+      <g class="cat-eyes">
+        <circle cx="39" cy="47" r="3.2" fill="#1E293B"/>
+        <circle cx="38" cy="45.8" r="1.1" fill="#FFFFFF"/>
+        <circle cx="57" cy="47" r="3.2" fill="#1E293B"/>
+        <circle cx="56" cy="45.8" r="1.1" fill="#FFFFFF"/>
+      </g>
+      <polygon points="46.5,51 49.5,51 48,53" fill="#9E98DC"/>
+      <path d="M44 54.5 Q46 57 48 54.5 Q50 57 52 54.5" fill="none" stroke="#1E293B" stroke-width="1.7" stroke-linecap="round"/>
+      <ellipse cx="39" cy="91" rx="5.5" ry="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+      <ellipse cx="57" cy="91" rx="5.5" ry="4" fill="#FFFFFF" stroke="#1E293B" stroke-width="2.2"/>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="1" y="1" width="858" height="274" rx="22" fill="none" stroke="#E5E1F2" stroke-width="1.5"/>
+</svg>

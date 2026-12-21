@@ -1,184 +1,185 @@
-<!-- ☕ Cozy README untuk deryhafizh — taruh di repo deryhafizh/deryhafizh sebagai README.md, folder assets/ ikut diunggah -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=190&section=header&text=Halo,%20aku%20Dery%20🌙&fontSize=42&fontColor=FFF3E0&fontAlignY=38&desc=ngopi%20dulu,%20ngoding%20kemudian%20☕&descSize=17&descAlignY=60" alt="header" />
-
-<img src="assets/typing.svg" alt="Typing animation" width="600"/>
-
-<br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=deryhafizh&label=Pengunjung+warung&color=e76f51&style=flat-square)
-![Followers](https://img.shields.io/github/followers/deryhafizh?label=Followers&style=flat-square&color=f4a261&labelColor=3d2c24)
-![Repos](https://img.shields.io/badge/Repositori-5-e9c46a?style=flat-square&labelColor=3d2c24)
+<a href="https://deryhafizh-porto-self-tau.vercel.app/">
+  <img src="assets/hero-banner.svg" alt="Dery Hafizh Latief · Portofolio Web & Informatika" width="860"/>
+</a>
 
 <br/>
 
-[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-Kunjungi_websiteku-e76f51?style=for-the-badge&labelColor=3d2c24)](https://deryhafizh-porto-self-tau.vercel.app/)
+<img src="assets/typing.svg" alt="Status Dery Hafizh" width="660"/>
+
+<br/>
+
+[![Web Portofolio](https://img.shields.io/badge/Web_Portofolio-deryhafizh--porto.vercel.app-9E98DC?style=for-the-badge&logo=vercel&logoColor=white&labelColor=4F4698)](https://deryhafizh-porto-self-tau.vercel.app/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-deryhafizh-7F98E6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=4F4698)](https://www.linkedin.com/in/deryhafizh/)
+[![Email](https://img.shields.io/badge/Email-derycikampek%40gmail.com-C592C9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=4F4698)](mailto:derycikampek@gmail.com)
+
+<br/>
+
+![Pengunjung Profil](https://komarev.com/ghpvc/?username=deryhafizh&label=Pengunjung&color=9E98DC&labelColor=4F4698&style=flat-square)
+![Followers](https://img.shields.io/github/followers/deryhafizh?label=Followers&color=7F98E6&labelColor=4F4698&style=flat-square)
+![Proyek Live](https://img.shields.io/badge/Proyek_Live-4_Aplikasi-C592C9?style=flat-square&labelColor=4F4698)
 
 </div>
 
 ---
 
-## 🛋️ Tentang Aku
+## 01 · Tentang Saya
 
-<img align="right" width="170" src="https://avatars.githubusercontent.com/u/105975218?v=4" alt="avatar deryhafizh"/>
+<img align="right" width="164" src="https://avatars.githubusercontent.com/u/105975218?v=4" alt="Foto profil Dery Hafizh Latief"/>
 
-Halo! Aku **Dery Hafizh Latief** (Znt), mahasiswa **Informatika Universitas Gunadarma angkatan 2025**. Aku tertarik pada programming, software development, dan teknologi baru. Masih belajar, tapi senang bereksperimen dan membangun proyek kecil supaya paham cara kerja teknologi.
+Halo, saya **Dery Hafizh Latief** (`Znt`), mahasiswa **S1 Informatika Universitas Gunadarma angkatan 2025**. Saya fokus membangun aplikasi web yang bersih dan responsif, mengeksplorasi backend multi-bahasa, serta mengolah data nyata lewat proyek yang bisa langsung dicoba.
 
-```text
-👋 Nama       : Dery Hafizh Latief (Znt)
-🎓 Kampus     : Universitas Gunadarma, Informatika '25
-🌱 Status     : Currently learning & building
-🎯 Fokus      : Programming & software development
-☕ Bahan bakar: Kopi, lagu santai, dan rasa penasaran
-```
+| Profil | Detail |
+|---|---|
+| **Nama** | Dery Hafizh Latief (`Znt`) |
+| **Pendidikan** | Universitas Gunadarma · S1 Informatika '25 |
+| **Fokus** | Web Development, Backend (Go / C / COBOL) & Data Exploration |
+| **Status** | Terbuka untuk kolaborasi & belajar bersama |
+| **Web Portofolio** | [deryhafizh-porto-self-tau.vercel.app](https://deryhafizh-porto-self-tau.vercel.app/) |
 
 <br clear="right"/>
 
-> *"Setiap baris kode adalah kesempatan untuk belajar sesuatu yang baru."* 🍃
+> *"Setiap baris kode adalah kesempatan untuk belajar sesuatu yang baru."*
 
 ---
 
-## 🧰 Tech Stack yang Sedang Kupelajari
+## 02 · Proyek Pilihan
+
+Klik kartu di bawah untuk langsung mencoba **Live Demo** masing-masing aplikasi, atau buka rincian untuk melihat arsitektur dan teknologi yang dibangun.
 
 <div align="center">
 
-![HTML5](https://img.shields.io/badge/HTML-Learning-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS-Learning-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-Exploring-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/Python-Beginner-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+<a href="https://cafe-kalamanis-redesign.vercel.app/"><img src="assets/card-kalamanis.svg" alt="Cafe Kalamanis" width="410"/></a>
+<a href="https://trusttrapguardian.vercel.app/"><img src="assets/card-guardian.svg" alt="The Trust Trap Guardian" width="410"/></a>
+
+<a href="https://project-imdb-statistik-o67m6svvssvp973uvaqwc6.streamlit.app/"><img src="assets/card-imdb.svg" alt="Project-IMDB-Statistik" width="410"/></a>
+<a href="https://deryhafizh.github.io/Zeta-web-byZnt/"><img src="assets/card-zeta.svg" alt="Zeta-web-byZnt" width="410"/></a>
 
 </div>
-
-<details>
-<summary><b>🔍 Klik untuk lihat hal-hal yang kusukai di luar kode</b></summary>
-<br/>
-
-- 🧩 **Competitive Programming**: melatih logika, algoritma, dan problem solving
-- 🛠️ **Software Development**: mengubah ide jadi produk digital yang berfungsi
-- 📚 **Continuous Learning**: belajar lewat praktik dan eksperimen langsung
-- 🤝 **Kolaborasi**: bertukar ide dan mengerjakan proyek bermakna bersama
-
-</details>
-
-<details>
-<summary><b>🗺️ Klik untuk lihat rencana belajarku</b></summary>
-<br/>
-
-- [x] Dasar HTML & membuat halaman web
-- [x] Dasar Python & analisis data sederhana
-- [ ] CSS responsif & tampilan modern
-- [ ] JavaScript untuk web interaktif
-- [ ] Algoritma & competitive programming
-- [ ] Bikin proyek kolaborasi pertama 🎉
-
-</details>
-
----
-
-## 🏡 Proyek di Rumahku
-
-<div align="center">
-
-<a href="https://project-imdb-statistik-o67m6svvssvp973uvaqwc6.streamlit.app/"><img src="assets/repo-imdb.svg" alt="Project IMDB Statistik" width="400"/></a>
-<a href="https://deryhafizh.github.io/Zeta-web-byZnt/"><img src="assets/repo-zeta.svg" alt="Zeta Web" width="400"/></a>
-<a href="https://scan-to-guidance.lovable.app"><img src="assets/repo-guardians.svg" alt="scan-to-guidance (Guardians)" width="400"/></a>
-
-</div>
-
-<details>
-<summary><b>🎬 Project-IMDB-Statistik</b> <sub>(Python)</sub></summary>
-<br/>
-
-Proyek analisis statistik dari dataset IMDB. Isinya aplikasi `app.py`, data `IMBD.csv`, dan `requirements.txt` supaya mudah dijalankan ulang. Tempat aku latihan mengolah data dan membaca pola dari angka.
-
-🔗 [Lihat repositori](https://github.com/deryhafizh/Project-IMDB-Statistik)
-
-</details>
-
-<details>
-<summary><b>🌐 Zeta-web-byZnt</b> <sub>(HTML)</sub></summary>
-<br/>
-
-Website bertema Vestia Zeta (Hololive ID) yang kubuat dari nol dengan `index.html` dan `style.css`. Ada juga halaman media sosial dan mini game roll (`Game.html` + `game.py`) dengan hasil epic, langka, dan gagal.
-
-🔗 [Lihat repositori](https://github.com/deryhafizh/Zeta-web-byZnt)
-
-</details>
 
 <details open>
-<summary><b>🛡️ scan-to-guidance (Guardians)</b> <sub>(Web app)</sub></summary>
+<summary><b>Cafe Kalamanis</b> <sub>(Web App · 2026 · Go + C + COBOL · Private Repo)</sub></summary>
 <br/>
 
-**Guardians** membantu mengenali dan mengatasi pesan penipuan. Tempel pesan yang mencurigakan, tekan **Scan pesan**, lalu dapatkan langkah penyelamatan otomatis sesuai modus penipuannya. Alurnya sederhana: **Recognize · Learn · Act**, yaitu kenali, pelajari, lalu bertindak.
+Aplikasi pemesanan kafe terpadu bertema **Tarot Starlight** yang menghubungkan sisi pelanggan dan panel admin dengan autentikasi RBAC, pembaruan status real-time via Server-Sent Events (SSE), serta integrasi tiga bahasa pemrograman:
+- **Go:** Server HTTP/JSON, autentikasi cookie HMAC, RBAC, rotasi 5 QRIS/Transfer Bank, dan penyiaran event SSE.
+- **C:** Modul kalkulasi transaksi dan rekap statistik dengan alokasi memori dinamis aman (`calloc`/`realloc`) serta validasi anti-overflow.
+- **COBOL:** Generator laporan bisnis otomatis dari berkas record *fixed-width* 94-byte.
 
-🔗 [Lihat repositori](https://github.com/deryhafizh/scan-to-guidance)
+Tautan: [Buka Live Demo (Vercel)](https://cafe-kalamanis-redesign.vercel.app/) · `Private Repo (Kode Tertutup)`
 
 </details>
-
----
-
-## 📊 Statistik GitHub
-
-<div align="center">
-
-<img src="https://streak-stats.demolab.com?user=deryhafizh&background=2d2420&ring=f4a261&fire=e76f51&currStreakNum=e9d8c4&currStreakLabel=f4a261&sideNums=e9d8c4&sideLabels=e9c46a&dates=b8a590&stroke=5a4636&border=5a4636" alt="Streak"/>
-
-<br/><br/>
-
-![Python](https://img.shields.io/badge/Bahasa-Python-3572A5?style=flat-square&labelColor=3d2c24)
-![HTML](https://img.shields.io/badge/Bahasa-HTML-e34c26?style=flat-square&labelColor=3d2c24)
-![Followers](https://img.shields.io/github/followers/deryhafizh?label=Followers&style=flat-square&color=f4a261&labelColor=3d2c24)
-![Following](https://img.shields.io/badge/Following-2-e9c46a?style=flat-square&labelColor=3d2c24)
-
-</div>
-
----
-
-## 🎵 Pojok Santai
 
 <details>
-<summary><b>☕ Klik kalau mau ditraktir kopi virtual</b></summary>
+<summary><b>The Trust Trap Guardian</b> <sub>(Web App · 2026 · React + TypeScript + Tailwind CSS)</sub></summary>
 <br/>
 
-```text
-   ( (
-    ) )
-  ........
-  |      |]
-  \      /
-   `----'
+Detektor heuristik penipuan digital untuk pesan berbahasa Indonesia yang membedah tanda manipulasi psikologis secara lokal di sisi klien lewat alur tiga langkah: **Recognize, Act, dan Learn**, lengkap dengan 6 skenario uji cepat satu klik.
 
-  Satu cangkir untukmu. Semangat belajarnya! 🌿
-```
+Tautan: [Buka Live Demo (Vercel)](https://trusttrapguardian.vercel.app/) · [Source Code (GitHub)](https://github.com/Micho-Anta/TrustTrapGuardian)
 
 </details>
 
+<details>
+<summary><b>Project-IMDB-Statistik</b> <sub>(Python &amp; Data · 2025 · Python + Streamlit)</sub></summary>
+<br/>
+
+Portal eksplorasi dan analisis statistik untuk **9.957 data film IMDb** (1932 sampai 2025), lengkap dengan metrik ringkasan dataset, pencarian film, daftar unggulan, grafik statistik publik, dan fitur unduh CSV.
+
+Tautan: [Buka Live Demo (Streamlit)](https://project-imdb-statistik-o67m6svvssvp973uvaqwc6.streamlit.app/) · [Source Code (GitHub)](https://github.com/deryhafizh/Project-IMDB-Statistik)
+
+</details>
+
+<details>
+<summary><b>Zeta-web-byZnt</b> <sub>(Web App · 2025 · HTML + CSS + Python)</sub></summary>
+<br/>
+
+Website karakter bertema Vestia Zeta (Hololive ID) yang ditulis langsung dari nol menggunakan HTML &amp; CSS murni (Home, Social Media, Game), dilengkapi eksperimen mini game roll (`Game.html` + `game.py`) dan dipublikasikan lewat GitHub Pages.
+
+Tautan: [Buka Live Demo (GitHub Pages)](https://deryhafizh.github.io/Zeta-web-byZnt/) · [Source Code (GitHub)](https://github.com/deryhafizh/Zeta-web-byZnt)
+
+</details>
+
+---
+
+## 03 · Keahlian & Tech Stack
+
 <div align="center">
 
-> ✨ *Keep Learning. Keep Building.* ✨
+**Pengembangan Web**
+
+![HTML](https://img.shields.io/badge/HTML-Learning-9E98DC?style=for-the-badge&logo=html5&logoColor=white&labelColor=4F4698)
+![CSS](https://img.shields.io/badge/CSS-Learning-9E98DC?style=for-the-badge&logo=css3&logoColor=white&labelColor=4F4698)
+![JavaScript](https://img.shields.io/badge/JavaScript-Exploring-7F98E6?style=for-the-badge&logo=javascript&logoColor=white&labelColor=4F4698)
+![React](https://img.shields.io/badge/React-Exploring-7F98E6?style=for-the-badge&logo=react&logoColor=white&labelColor=4F4698)
+![TypeScript](https://img.shields.io/badge/TypeScript-Exploring-7F98E6?style=for-the-badge&logo=typescript&logoColor=white&labelColor=4F4698)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-Exploring-C592C9?style=for-the-badge&logo=tailwindcss&logoColor=white&labelColor=4F4698)
+
+**Pemrograman, Backend & Data**
+
+![Python](https://img.shields.io/badge/Python-Beginner-9E98DC?style=for-the-badge&logo=python&logoColor=white&labelColor=4F4698)
+![Go](https://img.shields.io/badge/Go-Exploring-7F98E6?style=for-the-badge&logo=go&logoColor=white&labelColor=4F4698)
+![C](https://img.shields.io/badge/C-Exploring-C592C9?style=for-the-badge&logo=c&logoColor=white&labelColor=4F4698)
+![COBOL](https://img.shields.io/badge/COBOL-Exploring-9E98DC?style=for-the-badge&labelColor=4F4698)
+![Streamlit](https://img.shields.io/badge/Streamlit-Exploring-C592C9?style=for-the-badge&logo=streamlit&logoColor=white&labelColor=4F4698)
+
+**Tools & Alur Kerja**
+
+![Git](https://img.shields.io/badge/Git-Active-9E98DC?style=for-the-badge&logo=git&logoColor=white&labelColor=4F4698)
+![GitHub](https://img.shields.io/badge/GitHub-Active-7F98E6?style=for-the-badge&logo=github&logoColor=white&labelColor=4F4698)
+![Vercel](https://img.shields.io/badge/Vercel-Deploy-C592C9?style=for-the-badge&logo=vercel&logoColor=white&labelColor=4F4698)
+
+</div>
+
+<details>
+<summary><b>Peta Perjalanan Belajar & Minat</b></summary>
+<br/>
+
+- [x] Fondasi HTML &amp; CSS responsif untuk web modern
+- [x] Dasar Python &amp; eksplorasi dataset publik (`Project-IMDB-Statistik`)
+- [x] JavaScript, React &amp; TypeScript untuk antarmuka web interaktif
+- [x] Proyek kolaborasi web pertama (`The Trust Trap Guardian`)
+- [x] Integrasi backend multi-bahasa Go + C + COBOL &amp; real-time SSE (`Cafe Kalamanis`)
+- [ ] Pendalaman struktur data, algoritma &amp; competitive programming
+
+</details>
+
+---
+
+## 04 · Pendidikan & Perjalanan
+
+- **Universitas Gunadarma** (`2025 - Sekarang`) · *Mahasiswa S1 Informatika*
+  Mempelajari fondasi algoritma, struktur logika pemrograman, analisis data dengan Python, serta pengembangan perangkat lunak modern.
+- **Pembelajaran & Proyek Mandiri** (`2025 - Sekarang`) · *Web & Data Explorer*
+  Menerapkan materi kuliah ke proyek nyata yang dipublikasikan secara langsung di Vercel, Streamlit, dan GitHub Pages.
+
+---
+
+## 05 · Statistik GitHub
+
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=deryhafizh&background=F9F8FD&border=E5E1F2&stroke=E5E1F2&ring=9E98DC&fire=C592C9&currStreakNum=1E293B&sideNums=1E293B&currStreakLabel=4F4698&sideLabels=4F4698&dates=64748B&border_radius=14" alt="Statistik Streak GitHub Dery Hafizh"/>
 
 </div>
 
 ---
 
-## 💌 Mari Terhubung
+## 06 · Mari Terhubung
 
-Punya ide, peluang, atau proyek? Yuk ngobrol!
+Punya ide proyek, ingin diskusi pengembangan web, atau terbuka untuk kolaborasi? Kunjungi portofolio utama saya atau hubungi langsung lewat tautan di bawah.
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-derycikampek@gmail.com-e9c46a?style=for-the-badge&logo=gmail&logoColor=2d2420&labelColor=3d2c24)](mailto:derycikampek@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dery_Hafizh-e76f51?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=3d2c24)](https://www.linkedin.com/in/deryhafizh/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-dery--builds--a--future-f4a261?style=for-the-badge&logo=googlechrome&logoColor=2d2420&labelColor=3d2c24)](https://dery-builds-a-future.lovable.app)
+[![Portofolio Live](https://img.shields.io/badge/Portofolio_Live-Kunjungi_Website-9E98DC?style=for-the-badge&logo=vercel&logoColor=white&labelColor=4F4698)](https://deryhafizh-porto-self-tau.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-derycikampek%40gmail.com-C592C9?style=for-the-badge&logo=gmail&logoColor=white&labelColor=4F4698)](mailto:derycikampek@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Dery_Hafizh-7F98E6?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=4F4698)](https://www.linkedin.com/in/deryhafizh/)
 
 <br/>
 
-<sub>Terima kasih sudah mampir, semoga harimu hangat seperti secangkir teh 🍵</sub>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=110&section=footer" alt="footer"/>
+<a href="https://deryhafizh-porto-self-tau.vercel.app/">
+  <img src="assets/footer-wave.svg" alt="Keep Learning. Keep Building." width="860"/>
+</a>
 
 </div>

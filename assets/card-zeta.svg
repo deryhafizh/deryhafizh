@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="156" viewBox="0 0 410 156" role="img" aria-label="Proyek Zeta-web-byZnt">
+  <defs>
+    <clipPath id="zt-clip"><rect x="1" y="1" width="408" height="154" rx="16"/></clipPath>
+    <linearGradient id="zt-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C592C9"/>
+      <stop offset="52%" stop-color="#9E98DC"/>
+      <stop offset="100%" stop-color="#7F98E6"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="408" height="154" rx="16" fill="#FFFFFF"/>
+
+  <g clip-path="url(#zt-clip)">
+    <rect x="0" y="0" width="410" height="4" fill="url(#zt-grad)"/>
+    <path d="M380 14 H396 V30" fill="none" stroke="#9E98DC" stroke-opacity="0.45" stroke-width="1.3" stroke-linecap="round"/>
+
+    <g transform="translate(362, 66) scale(0.55)" opacity="0.14">
+      <polygon points="32,4 52,32 32,76 12,32" fill="url(#zt-grad)"/>
+      <path d="M32 4 L32 76 M12 32 L52 32" stroke="#4F4698" stroke-width="1"/>
+    </g>
+
+    <!-- Row 1: Category pill + Public pill -->
+    <rect x="20" y="18" width="110" height="22" rx="8" fill="#F3F0FA"/>
+    <text x="75" y="32.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#4F4698">Web App · 2025</text>
+
+    <rect x="316" y="18" width="62" height="22" rx="8" fill="#F9F8FD" stroke="#E5E1F2" stroke-width="1.1"/>
+    <text x="347" y="32.5" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#4F4698">Public</text>
+
+    <!-- Row 2: Title -->
+    <text x="20" y="67" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#1E293B">Zeta-web-byZnt</text>
+
+    <!-- Row 3: Two-line description -->
+    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748B">Website karakter Vestia Zeta &amp; mini game roll</text>
+    <text x="20" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748B">dibangun dari nol dengan HTML, CSS &amp; Python.</text>
+
+    <line x1="20" y1="119" x2="390" y2="119" stroke="#E5E1F2" stroke-width="1"/>
+
+    <!-- Row 4: Tech pills + Live Demo CTA -->
+    <rect x="20" y="127" width="44" height="20" rx="6" fill="#F3F0FA"/>
+    <text x="42" y="140.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#4F4698">HTML</text>
+
+    <rect x="70" y="127" width="38" height="20" rx="6" fill="#F3F0FA"/>
+    <text x="89" y="140.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#4F4698">CSS</text>
+
+    <rect x="114" y="127" width="54" height="20" rx="6" fill="#F3F0FA"/>
+    <text x="141" y="140.5" text-anchor="middle" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#4F4698">Python</text>
+
+    <text x="390" y="141" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#4F4698">Live Demo ↗</text>
+  </g>
+
+  <rect x="1" y="1" width="408" height="154" rx="16" fill="none" stroke="#E5E1F2" stroke-width="1.5"/>
+</svg>

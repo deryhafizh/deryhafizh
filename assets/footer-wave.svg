@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="126" viewBox="0 0 860 126" role="img" aria-label="Footer gelombang pastel Dery Hafizh Latief">
+  <defs>
+    <clipPath id="footer-clip">
+      <rect x="1" y="1" width="858" height="124" rx="20"/>
+    </clipPath>
+    <linearGradient id="f-pastel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C592C9"/>
+      <stop offset="52%" stop-color="#9E98DC"/>
+      <stop offset="100%" stop-color="#7F98E6"/>
+    </linearGradient>
+    <linearGradient id="fw-1" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#C592C9" stop-opacity="0.30"/>
+      <stop offset="50%" stop-color="#7F98E6" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#C592C9" stop-opacity="0.30"/>
+    </linearGradient>
+    <linearGradient id="fw-2" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#7F98E6" stop-opacity="0.34"/>
+      <stop offset="50%" stop-color="#C592C9" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#7F98E6" stop-opacity="0.34"/>
+    </linearGradient>
+    <linearGradient id="fdh-core" x1="18%" y1="10%" x2="82%" y2="92%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E1DEFA"/>
+    </linearGradient>
+  </defs>
+
+  <style>
+    @keyframes fWaveL { from { transform: translateX(0); } to { transform: translateX(-860px); } }
+    @keyframes fWaveR { from { transform: translateX(-860px); } to { transform: translateX(0); } }
+    @keyframes fFloat { 0%, 100% { transform: translateY(-3px); } 50% { transform: translateY(3px); } }
+    .fw-l { animation: fWaveL 20s linear infinite; }
+    .fw-r { animation: fWaveR 15s linear infinite; }
+    .f-crys { animation: fFloat 4.8s ease-in-out infinite; }
+    @media (prefers-reduced-motion: reduce) {
+      .fw-l, .fw-r, .f-crys { animation: none !important; }
+    }
+  </style>
+
+  <rect x="1" y="1" width="858" height="124" rx="20" fill="#FFFFFF"/>
+
+  <g clip-path="url(#footer-clip)">
+    <!-- Ambient pastel bubbles -->
+    <circle cx="118" cy="30" r="2.6" fill="#C592C9" opacity="0.58"/>
+    <circle cx="268" cy="24" r="3.2" fill="#FFFFFF" stroke="#9E98DC" stroke-width="1.2"/>
+    <circle cx="596" cy="26" r="3.0" fill="#FFFFFF" stroke="#7F98E6" stroke-width="1.2"/>
+    <circle cx="746" cy="32" r="2.5" fill="#9E98DC" opacity="0.6"/>
+
+    <!-- Layered animated pastel waves -->
+    <g class="fw-l">
+      <path fill="url(#fw-1)" d="M0,40 C215,64 645,16 860,40 C1075,64 1505,16 1720,40 L1720,126 L0,126 Z"/>
+    </g>
+    <g class="fw-r">
+      <path fill="url(#fw-2)" d="M0,52 C215,28 645,74 860,52 C1075,28 1505,74 1720,52 L1720,126 L0,126 Z"/>
+    </g>
+    <path fill="#F3F0FA" d="M0,66 C260,54 580,76 860,64 L860,126 L0,126 Z"/>
+
+    <!-- Floating mini purple crystal resting gracefully in the footer wave (left-center) -->
+    <g transform="translate(148, 22) scale(0.46)">
+      <g class="f-crys">
+        <polygon points="48,10 22,52 36,58" fill="#F5EBFF"/>
+        <polygon points="48,10 36,58 60,58" fill="#C592C9"/>
+        <polygon points="48,10 60,58 74,52" fill="#7F98E6"/>
+        <polygon points="22,52 36,58 48,126" fill="#9E98DC"/>
+        <polygon points="36,58 60,58 48,126" fill="#5D55B2"/>
+        <polygon points="60,58 74,52 48,126" fill="#4F4698"/>
+        <polygon points="48,10 74,52 48,126 22,52" fill="none" stroke="#4F4698" stroke-opacity="0.38" stroke-width="1.5"/>
+        <path d="M48 10 L36 58 L48 126 M48 10 L60 58 L48 126 M22 52 L36 58 L60 58 L74 52" fill="none" stroke="#FFFFFF" stroke-opacity="0.62" stroke-width="1.2"/>
+      </g>
+    </g>
+
+    <!-- Footer brand content: DH Crystal Cat mini logo + Keep Learning quote -->
+    <g transform="translate(274, 75) scale(0.50)">
+      <polygon points="14,7 25,16 32,13 39,16 50,7 55,24 52,41 32,58 12,41 9,24" fill="url(#fdh-core)" stroke="#4F4698" stroke-width="2" stroke-linejoin="round"/>
+      <polygon points="15.5,11.5 12.2,22 22.8,17.4" fill="#C592C9" opacity="0.9"/>
+      <polygon points="48.5,11.5 51.8,22 41.2,17.4" fill="#7F98E6" opacity="0.9"/>
+      <g fill="#1E293B">
+        <path fill-rule="evenodd" d="M17.8 24.4 H24.0 C28.8 24.4 31.4 27.5 31.4 32.1 C31.4 36.7 28.8 39.8 24.0 39.8 H17.8 V38.3 H19.3 V25.9 H17.8 Z M22.2 26.1 V38.1 H23.9 C27.0 38.1 28.5 35.8 28.5 32.1 C28.5 28.4 27.0 26.1 23.9 26.1 Z"/>
+        <path d="M33.2 24.4 H38.8 V25.9 H37.3 V31.2 H42.5 V25.9 H41.0 V24.4 H46.6 V25.9 H45.2 V38.3 H46.6 V39.8 H41.0 V38.3 H42.5 V32.9 H37.3 V38.3 H38.8 V39.8 H33.2 V38.3 H34.6 V25.9 H33.2 Z"/>
+      </g>
+    </g>
+
+    <text x="316" y="92" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="600" font-style="italic" fill="#1E293B">Keep Learning. Keep Building.</text>
+    <text x="316" y="110" font-family="ui-monospace, 'Cascadia Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#4F4698">Dery Hafizh Latief · Universitas Gunadarma · S1 Informatika '25</text>
+
+    <!-- Bottom pastel hairline -->
+    <rect x="0" y="122.5" width="860" height="3.5" fill="url(#f-pastel)"/>
+  </g>
+
+  <rect x="1" y="1" width="858" height="124" rx="20" fill="none" stroke="#E5E1F2" stroke-width="1.5"/>
+</svg>
